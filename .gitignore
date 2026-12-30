@@ -1,0 +1,32 @@
+# Model checkpoints
+*.pth
+*.pt
+
+# Raw datasets
+*.tar
+*.tif
+*.tiff
+
+# Private metadata
+outputs/finetune_448_test_predictions.csv
+outputs/gradcam/gradcam_examples_metadata.csv
+
+# Large original Grad-CAM montage
+outputs/gradcam/gradcam_classwise_montage.png
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Git
+.DS_Store
+# Individual high-resolution Grad-CAM examples
+outputs/gradcam/*_correct_*.png
+outputs/gradcam/*_incorrect_*.png

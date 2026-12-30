@@ -1,0 +1,39 @@
+{
+  "normal": {
+    "precision": 0.5,
+    "recall": 0.559322033898305,
+    "f1-score": 0.528,
+    "support": 59.0
+  },
+  "nonneoplastic": {
+    "precision": 0.40425531914893614,
+    "recall": 0.4418604651162791,
+    "f1-score": 0.4222222222222222,
+    "support": 86.0
+  },
+  "neoplastic": {
+    "precision": 0.7818181818181819,
+    "recall": 0.6972972972972973,
+    "f1-score": 0.7371428571428571,
+    "support": 185.0
+  },
+  "carcinom": {
+    "precision": 0.375,
+    "recall": 0.47368421052631576,
+    "f1-score": 0.4186046511627907,
+    "support": 19.0
+  },
+  "accuracy": 0.5988538681948424,
+  "macro avg": {
+    "precision": 0.5152683752417795,
+    "recall": 0.5430410017095493,
+    "f1-score": 0.5264924326319675,
+    "support": 349.0
+  },
+  "weighted avg": {
+    "precision": 0.6189894586910377,
+    "recall": 0.5988538681948424,
+    "f1-score": 0.606842487262558,
+    "support": 349.0
+  }
+}

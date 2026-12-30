@@ -1,0 +1,111 @@
+{
+    "project": "Colorectal Histopathology Classification",
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "hardware": {
+        "cuda_available": true,
+        "gpu_name": "Tesla T4",
+        "cuda_version": "13.0",
+        "pytorch_device": "cuda"
+    },
+    "software": {
+        "torch": "2.14.1+cu130",
+        "torchvision": "0.29.1+cu130",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0",
+        "seaborn": "0.13.2",
+        "opencv-python": "5.1.0.95",
+        "Pillow": "13.0.0"
+    },
+    "dataset": {
+        "metadata_images": 1903,
+        "labelled_images": 1899,
+        "missing_labels": 4,
+        "unique_patients": 198,
+        "splits": {
+            "test": {
+                "images": 374,
+                "patients": 39,
+                "class_distribution": {
+                    "neoplastic": 166,
+                    "nonneoplastic": 107,
+                    "normal": 86,
+                    "carcinom": 15
+                }
+            },
+            "train": {
+                "images": 1176,
+                "patients": 118,
+                "class_distribution": {
+                    "neoplastic": 589,
+                    "nonneoplastic": 322,
+                    "normal": 225,
+                    "carcinom": 40
+                }
+            },
+            "val": {
+                "images": 349,
+                "patients": 41,
+                "class_distribution": {
+                    "neoplastic": 185,
+                    "nonneoplastic": 86,
+                    "normal": 59,
+                    "carcinom": 19
+                }
+            }
+        }
+    },
+    "checkpoints": [
+        {
+            "filename": "baseline_best.pth",
+            "size_MB": 90.01
+        },
+        {
+            "filename": "baseline_last.pth",
+            "size_MB": 90.07
+        },
+        {
+            "filename": "baseline_lunit_best.pth",
+            "size_MB": 90.01
+        },
+        {
+            "filename": "baseline_lunit_last.pth",
+            "size_MB": 90.08
+        },
+        {
+            "filename": "finetune_448_best.pth",
+            "size_MB": 90.01
+        },
+        {
+            "filename": "finetune_448_last.pth",
+            "size_MB": 258.48
+        },
+        {
+            "filename": "finetune_l3l4_best.pth",
+            "size_MB": 90.01
+        },
+        {
+            "filename": "finetune_l3l4_last.pth",
+            "size_MB": 258.48
+        },
+        {
+            "filename": "finetune_lunit_best.pth",
+            "size_MB": 90.01
+        },
+        {
+            "filename": "finetune_lunit_last.pth",
+            "size_MB": 258.48
+        },
+        {
+            "filename": "finetune_regular_best.pth",
+            "size_MB": 90.01
+        },
+        {
+            "filename": "finetune_regular_last.pth",
+            "size_MB": 258.48
+        }
+    ],
+    "selected_checkpoint": "finetune_448_best.pth"
+}
